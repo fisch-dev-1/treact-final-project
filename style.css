@@ -1323,7 +1323,7 @@ footer {
 
 .footer__list:hover {
     cursor: not-allowed;
-    content: "";
+    text-decoration: underline;
     transition: all 300ms ease;
 }
 
