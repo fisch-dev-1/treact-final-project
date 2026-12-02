@@ -989,9 +989,8 @@ TESTIMONIALS ↓
   display: flex;
   flex-direction: column;
   align-items: center;
-  width: 700px;
-  max-width: 1280px;
-  margin-left: 60px;
+  width: 50%;
+  margin-left: 64px;
 }
 
 .section__title--testimonials {
@@ -1024,34 +1023,97 @@ TESTIMONIALS ↓
 .testimonials__img {
   position: relative;
   display: flex;
-  width: 650px;
+  width: 50%;
 }
 
 .testimonial {
-    display: flex;
-    flex-direction: column;
-    justify-content: left;
-    align-items: left;
+  margin-top: 40px;
 }
 
 .testimonial__rating {
-    color: #F7AE56 ;
-    margin-top: 30px;
+  color: #f7ae56;
+  margin-top: 30px;
+  letter-spacing: 1px;
+}
 
+.fa-solid {
+  color: #f7ae56;
+  font-weight: 900;
 }
 
 .fa-star {
-    color: rgb(246 173 85);
-    display: inline-block;
-    height: 20px;
-    width: 20px;
+  display: inline-block;
+  height: 20px;
+  width: 20px;
 }
 
-.fa-solid .fas {
-    color: #F7AE56;
-    font-weight: 900;
+.fa-star path {
+  color: rgb(246, 173, 85);
 }
 
+.testimonial__title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 20px;
+  letter-spacing: 0.5px;
+}
+
+.testimonial__para {
+  font-weight: 500;
+  font-size: 16px;
+  margin-top: 20px;
+  letter-spacing: 0.5px;
+  line-height: 25px;
+  color: #4a5568;
+  width: 10000;
+}
+
+.container__testimonials {
+  width: 100%;
+}
+
+.testimonial__bottom {
+  display: flex;
+  justify-content: space-between;
+}
+
+.testimonial__profile {
+    display: flex;
+    align-items: center;
+    margin-top: 35px;
+}
+
+.testimonial__img {
+    border-radius: 50%;
+    max-width: 80px;
+    margin-right: 25px;
+}
+
+.testimonial__details {
+    line-height: 1.5;
+}
+
+.testimonial__name {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: .5px;
+}
+
+.testimonial__role{
+    color: #7c8ba1;
+    font-weight: 500;
+}
+
+.testimonial__buttons {
+    display: flex;
+    align-items: center;
+}
+
+.testimonial__button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 /* 
 
 START / CALL TO ACTION ↓
