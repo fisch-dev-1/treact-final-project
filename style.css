@@ -1158,6 +1158,13 @@ START / CALL TO ACTION ↓
   overflow: hidden;
 }
 
+#start .container {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-right: -41px;
+}
+
 .start__blob--1 {
   position: absolute;
   bottom: 0px;
@@ -1445,7 +1452,6 @@ MOBILE RESPONSIVENESS ↓
   }
 
   #quality .row {
-    align-items: flex-end;
     max-width: 1024px;
   }
 
@@ -1455,7 +1461,6 @@ MOBILE RESPONSIVENESS ↓
   }
 
   #steps .row {
-    align-items: flex-end;
     max-width: 1024px;
   }
 
@@ -1469,29 +1474,36 @@ MOBILE RESPONSIVENESS ↓
   }
 
   #values .row {
-    align-items: flex-end;
     max-width: 1080px;
   }
 
   #pricing .row {
     max-width: 1080px;
-    margin-right: -40px;
   }
 
   .plans {
-    align-items: flex-end;
     margin-left: 50px;
   }
 
   #testimonials .row {
-    align-items: flex-end;
     max-width: 1080px;
   }
 
-  .testimonials__img {
-    
+  .container__testimonials {
+    width: 90%;
+    margin-left: -70px;
+  }
+
+  .section__para--testimonials {
+    width: 480px;
+  }
+
+  #start .container {
+    margin-left: -10px;
   }
 }
+
+
 
 @media (max-width: 1024px) {
   .btn__menu {
