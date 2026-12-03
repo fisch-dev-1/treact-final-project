@@ -1306,6 +1306,7 @@ footer {
   color: #f7fafc;
   font-weight: 700;
   margin-bottom: 20px;
+  z-index: 100;
 }
 
 .footer__column {
@@ -1314,6 +1315,7 @@ footer {
   width: calc(100% / 5);
   align-items: flex-start;
   justify-content: left;
+  z-index: 100;
 }
 
 .footer__link {
@@ -1401,6 +1403,7 @@ footer {
   border-radius: 50%;
   padding: 8px;
   margin-left: 15px;
+  z-index: 100;
 }
 
 .footer__social:hover {
@@ -1417,6 +1420,7 @@ MOBILE RESPONSIVENESS ↓
 @media (max-width: 1280px) {
   header .row {
     align-items: flex-end;
+    max-width: 1080px;
   }
 
   .header__customers {
@@ -1430,6 +1434,62 @@ MOBILE RESPONSIVENESS ↓
   .header__img--wrapper {
     display: flex;
     justify-content: flex-end;
+  }
+
+  .header__description {
+    max-width: 500px;
+  }
+
+  header h1 {
+    font-size: 47px;
+  }
+
+  #quality .row {
+    align-items: flex-end;
+    max-width: 1024px;
+  }
+
+  .quality__img--wrapper {
+    margin-left: 50px;
+    margin-top: -100px;
+  }
+
+  #steps .row {
+    align-items: flex-end;
+    max-width: 1024px;
+  }
+
+  .steps__img--wrapper {
+    margin-top: 100px;
+  }
+
+  .container__steps {
+    margin-left: -325px;
+    margin-right: -90px;
+  }
+
+  #values .row {
+    align-items: flex-end;
+    max-width: 1080px;
+  }
+
+  #pricing .row {
+    max-width: 1080px;
+    margin-right: -40px;
+  }
+
+  .plans {
+    align-items: flex-end;
+    margin-left: 50px;
+  }
+
+  #testimonials .row {
+    align-items: flex-end;
+    max-width: 1080px;
+  }
+
+  .testimonials__img {
+    
   }
 }
 
