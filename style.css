@@ -1424,6 +1424,92 @@ MOBILE RESPONSIVENESS ↓
 
 */
 
+@media (max-width: 1370px) {
+  header .row {
+    align-items: flex-end;
+    max-width: 1240px;
+  }
+
+  .header__customers {
+    padding-right: 64px;
+  }
+
+  .header__img {
+    max-width: 672px;
+  }
+
+  .header__img--wrapper {
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .header__description {
+    max-width: 660px;
+    padding-left: 30px;
+  }
+
+  header h1 {
+    font-size: 47px;
+  }
+
+  #quality .row {
+    max-width: 1240px;
+  }
+
+  .header__description--quality {
+    width: 600px; 
+    margin-left: 45px;
+  }
+
+  .quality__img--wrapper {
+    margin-right: 55px;
+    margin-left: 70px;
+  }
+
+  #steps .row {
+    max-width: 1240px;
+  }
+
+  .steps__img--wrapper {
+    margin-top: 50px;
+    margin-left: 30px;
+  }
+
+  .container__steps {
+    margin-left: -325px;
+  } 
+
+  #values .row {
+    max-width: 1240px;
+    margin: 0px 40px;
+  }
+
+  #pricing .row {
+    max-width: 1240px;
+  }
+
+  .plans {
+    margin-left: 50px;
+  }
+
+  #testimonials .row {
+    max-width: 1240px;
+  }
+
+  .container__testimonials {
+    width: 90%;
+    margin-left: -70px;
+  }
+
+  .section__para--testimonials {
+    width: 480px;
+  }
+
+  #start .container {
+    margin-left: -10px;
+  }
+}
+
 @media (max-width: 1280px) {
   header .row {
     align-items: flex-end;
